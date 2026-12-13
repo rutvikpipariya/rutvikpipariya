@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A,50:1B4F72,100:02569B&height=200&section=header&text=Rutvik%20Pipaliya&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=iOS%20Native%20%C2%B7%20Flutter%20%C2%B7%20Mobile%20App%20Developer&descAlignY=58&descSize=18" width="100%" />
 
 <a href="https://github.com/rutvikpipariya">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=02569B&center=true&vCenter=true&width=700&lines=Building+production+apps+with+Swift+%26+Flutter;Shipped+7%2B+apps+on+App+Store+%26+Play+Store;Author+of+2+open-source+Flutter+packages;Geo-fencing+%C2%B7+Real-time+%C2%B7+Firebase+%C2%B7+REST;Clean+Architecture+%7C+MVVM+%7C+Scalable+Code" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=02569B&center=true&vCenter=true&width=700&lines=3%2B+years+building+iOS+%26+Flutter+apps;Mastered+SwiftUI+%C2%B7+UIKit+%C2%B7+Flutter;Shipped+9%2B+apps+on+App+Store+%26+Play+Store+on+App+Store+%26+Play+Store;Author+of+2+open-source+Flutter+packages;Geo-fencing+%C2%B7+Real-time+%C2%B7+Firebase+%C2%B7+REST;Clean+Architecture+%7C+MVVM+%7C+Scalable+Code" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -22,10 +22,11 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/📱_Apps_Shipped-7%2B-02569B?style=for-the-badge&labelColor=0D1B2A" />
+<img src="https://img.shields.io/badge/📱_Apps_Shipped-9%2B-02569B?style=for-the-badge&labelColor=0D1B2A" />
 <img src="https://img.shields.io/badge/📦_pub.dev_Packages-2-0175C2?style=for-the-badge&labelColor=0D1B2A" />
-<img src="https://img.shields.io/badge/⏳_Experience-2.5%2B_Years-FA7343?style=for-the-badge&labelColor=0D1B2A" />
+<img src="https://img.shields.io/badge/⏳_Experience-3%2B_Years-FA7343?style=for-the-badge&labelColor=0D1B2A" />
 <img src="https://img.shields.io/badge/🏢_Enterprise_Client-HDFC_Life-34A853?style=for-the-badge&labelColor=0D1B2A" />
+<img src="https://img.shields.io/badge/🌎_Shipped_to-USA_%26_India-8A2BE2?style=for-the-badge&labelColor=0D1B2A" />
 
 </div>
 
@@ -37,11 +38,11 @@
 
 ### Hey there 👋
 
-I'm **Rutvik**, a **Mobile App Developer** at **Groot Technologies** who turns ideas into fast, polished apps for **iOS** and **Android**.
+I'm **Rutvik**, a **Mobile App Developer** at **Growideas Innovations** with **3+ years** of turning ideas into fast, polished apps for **iOS** and **Android**.
 
-I work across **Swift (SwiftUI / UIKit)** and **Flutter**, and I enjoy the hard parts: **geo-fencing, real-time data, location services** and getting apps through **App Store & Play Store** review.
+I've built deep, production-level expertise in **SwiftUI**, **UIKit** and **Flutter**. Today I work mainly in **Flutter**, alongside **native SwiftUI iOS** projects part-time. I enjoy the hard parts: **geo-fencing, real-time data, location services** and getting apps through **App Store & Play Store** review.
 
-My apps are used every day by **HDFC Life** branch staff, care seekers on **Dolphin Care**, and small businesses running loyalty programmes on **LoyaltyXpert**.
+My apps are used every day by **HDFC Life** branch staff, limo riders and chauffeurs across the **US** on **LimoDad**, care seekers on **Dolphin Care**, and small businesses running loyalty programmes on **LoyaltyXpert**.
 
 When I'm not shipping client work, I build **open-source Flutter packages** that bring native iOS feel to Flutter.
 
@@ -50,9 +51,10 @@ When I'm not shipping client work, I build **open-source Flutter packages** that
 
 ### ⚡ Quick Facts
 
-🏢 **Now:** Groot Technologies<br/>
+🏢 **Now:** Growideas Innovations<br/>
 📍 **Based in:** Ahmedabad, India 🇮🇳<br/>
-📱 **Focus:** iOS Native · Flutter<br/>
+🎯 **Mastered:** SwiftUI · UIKit · Flutter<br/>
+📱 **Now building:** Flutter + native SwiftUI<br/>
 🏗️ **Architecture:** MVVM · Clean · MVC<br/>
 🔥 **Backend:** Firebase · REST · SSO<br/>
 🧪 **Exploring:** KMP · React Native · GenUI<br/>
@@ -117,6 +119,8 @@ When I'm not shipping client work, I build **open-source Flutter packages** that
 
 | App | What it does | Stack | Download |
 |-----|--------------|-------|----------|
+| **LimoDad: Request a Limo** 🇺🇸 | US ride-hailing for luxury limos & chauffeurs: pick-up location, schedule, vehicle choice, Uber-style booking | iOS · Maps · Location | [<img src="https://img.shields.io/badge/App_Store-0D96F6?logo=app-store&logoColor=white" />](https://apps.apple.com/in/app/limodad-request-a-limo/id1522294727) |
+| **LimoDad: Drivers** 🇺🇸 | Driver & fleet app for chauffeurs and limo companies: receive rides, manage vehicles, branches and drivers | iOS · Location · Real-time | [<img src="https://img.shields.io/badge/App_Store-0D96F6?logo=app-store&logoColor=white" />](https://apps.apple.com/in/app/limodad-drivers/id1506570135) |
 | **SmartFM (HDFC Life)** | Workforce management: geo-fenced attendance, QR task verification, staff tracking across branches | Flutter · Firebase · Geo-fencing | [<img src="https://img.shields.io/badge/App_Store-0D96F6?logo=app-store&logoColor=white" />](https://apps.apple.com/in/app/smart-fm/id6745015712) [<img src="https://img.shields.io/badge/Play_Store-414141?logo=google-play&logoColor=white" />](https://play.google.com/store/apps/details?id=com.hdfclife.smartfm) |
 | **MConnect (HDFC Life)** | Enterprise attendance with geo-fence validation and SSO login | Swift · UIKit · CoreLocation · SSO | [<img src="https://img.shields.io/badge/App_Store-0D96F6?logo=app-store&logoColor=white" />](https://hdfclife-mconnect.appstor.io/) |
 | **Dolphin Care** | Location-based care platform that connects people with nearby trusted helpers | Flutter · Location · Ratings | [<img src="https://img.shields.io/badge/App_Store-0D96F6?logo=app-store&logoColor=white" />](https://apps.apple.com/in/app/dolphin-care/id6757064115) [<img src="https://img.shields.io/badge/Play_Store-414141?logo=google-play&logoColor=white" />](https://play.google.com/store/apps/details?id=com.dolphin_healthcare_customer.join) |
@@ -132,7 +136,17 @@ When I'm not shipping client work, I build **open-source Flutter packages** that
 ## 💼 Experience
 
 <details open>
-<summary><b>🚀 Groot Technologies Pvt. Ltd.</b> · Mobile App Developer · <i>Dec 2024 to Present</i></summary>
+<summary><b>💡 Growideas Innovations LLP</b> · Mobile App Developer · <i>Present</i></summary>
+<br/>
+
+- Working on **LimoDad**, a **US-based ride-hailing platform** for luxury limousines (Uber-style): a rider app to **request a limo** and a **driver / fleet app** for chauffeurs and limo companies
+- Building primarily in **Flutter**, alongside **native SwiftUI iOS** work part-time
+- Location services, real-time ride flows, SMS verification and App Store releases
+
+</details>
+
+<details>
+<summary><b>🚀 Groot Technologies Pvt. Ltd.</b> · Mobile App Developer · <i>Dec 2024 to 2026</i></summary>
 <br/>
 
 - Built **SmartFM** and **MConnect** for **HDFC Life**: geo-fenced attendance, QR verification, SSO, live attendance logs, **deployed across multiple branches**
@@ -231,6 +245,7 @@ When I'm not shipping client work, I build **open-source Flutter packages** that
 
 ## 📈 Currently Focusing On
 
+- 💙 Building production apps in **Flutter**, with part-time **native SwiftUI** iOS work
 - 🏗️ Advanced iOS architecture: **MVVM, Clean Architecture, modularisation**
 - ⚡ Flutter **performance optimisation** & native platform views
 - 💳 **In-App Purchases & Subscriptions**
