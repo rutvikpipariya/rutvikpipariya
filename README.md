@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rutvikpipariya/rutvikpipariya/main/assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rutvikpipariya/rutvikpipariya/main/assets/header-light.svg" />
-  <img alt="Rutvik Pipaliya. iOS and Flutter developer with nine shipped apps. Now at Growideas Innovations" src="https://raw.githubusercontent.com/rutvikpipariya/rutvikpipariya/main/assets/header-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rutvikpipariya/rutvikpipariya/main/assets/header-dark.svg?v=4" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rutvikpipariya/rutvikpipariya/main/assets/header-light.svg?v=4" />
+  <img alt="Rutvik Pipaliya. iOS and Flutter developer with nine shipped apps. Now at Growideas Innovations" src="https://raw.githubusercontent.com/rutvikpipariya/rutvikpipariya/main/assets/header-dark.svg?v=4" width="100%" />
 </picture>
 
 [LinkedIn](https://www.linkedin.com/in/rutvikpipaliya) · [Email](mailto:rutvikpipariya2@gmail.com) · [pub.dev](https://pub.dev/packages/glassy_ui_ios)
@@ -9,24 +9,24 @@
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rutvikpipariya/rutvikpipariya/main/assets/apps-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rutvikpipariya/rutvikpipariya/main/assets/apps-light.svg" />
-  <img alt="Screens from nine shipped apps: LimoDad rider and driver, MConnect, SmartFM, Bonder, Dolphin Care customer and helper, LoyaltyXpert and ChefBites" src="https://raw.githubusercontent.com/rutvikpipariya/rutvikpipariya/main/assets/apps-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rutvikpipariya/rutvikpipariya/main/assets/apps-dark.svg?v=4" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rutvikpipariya/rutvikpipariya/main/assets/apps-light.svg?v=4" />
+  <img alt="Screens from nine shipped apps: LimoDad rider and driver, MConnect, SmartFM, Bonder, Dolphin Care customer and helper, LoyaltyXpert and ChefBites" src="https://raw.githubusercontent.com/rutvikpipariya/rutvikpipariya/main/assets/apps-dark.svg?v=4" width="100%" />
 </picture>
 
 ## Apps
 
 | | App | What it does | Get it |
 |:-:|---|---|---|
-| [<img src="assets/icons/limodad.svg" width="40" />](https://apps.apple.com/in/app/limodad-request-a-limo/id1522294727) | **LimoDad: Request a Limo**<br/>`iOS · US` | Book a chauffeured limo, SUV or sedan: pick-up, time and vehicle class | [App Store](https://apps.apple.com/in/app/limodad-request-a-limo/id1522294727) |
-| [<img src="assets/icons/limodad-drivers.svg" width="40" />](https://apps.apple.com/in/app/limodad-drivers/id1506570135) | **LimoDad: Drivers**<br/>`iOS · US` | Chauffeurs and limo companies take rides and manage branches, vehicles and drivers | [App Store](https://apps.apple.com/in/app/limodad-drivers/id1506570135) |
-| [<img src="assets/icons/smartfm.svg" width="40" />](https://apps.apple.com/in/app/smart-fm/id6745015712) | **SmartFM**<br/>`Flutter · HDFC Life` | Geo-fenced attendance, QR task checks and staff tracking across branches | [App Store](https://apps.apple.com/in/app/smart-fm/id6745015712) · [Play Store](https://play.google.com/store/apps/details?id=com.hdfclife.smartfm) |
-| [<img src="assets/icons/mconnect.svg" width="40" />](https://play.google.com/store/apps/details?id=com.hdfclife.geofencing) | **HDFC Life MConnect**<br/>`SwiftUI · Kotlin · Java` | Native iOS and Android app for HDFC Life staff: geo-fenced check-in, attendance and leave tracking, SSO | [iOS (enterprise)](https://store.apps-hdfclife.com/) · [Play Store](https://play.google.com/store/apps/details?id=com.hdfclife.geofencing) |
-| [<img src="assets/icons/dolphin-care.svg" width="40" />](https://apps.apple.com/in/app/dolphin-care/id6757064115) | **Dolphin Care**<br/>`Flutter` | Find nearby helpers for medical and daily care, then rate the visit | [App Store](https://apps.apple.com/in/app/dolphin-care/id6757064115) · [Play Store](https://play.google.com/store/apps/details?id=com.dolphin_healthcare_customer.join) |
-| [<img src="assets/icons/dolphin-partner.svg" width="40" />](https://apps.apple.com/in/app/dolphin-care-partner/id6757067748) | **Dolphin Care Partner**<br/>`Flutter` | Helpers browse, accept and complete care requests | [App Store](https://apps.apple.com/in/app/dolphin-care-partner/id6757067748) · [Play Store](https://play.google.com/store/apps/details?id=com.join.dolphin_healthcare_helper) |
-| [<img src="assets/icons/loyaltyxpert.svg" width="40" />](https://apps.apple.com/in/app/loyaltyxpert/id1495613149) | **LoyaltyXpert**<br/>`Flutter · Firebase` | Loyalty points, referrals and redemption for small businesses, synced with their CRM | [App Store](https://apps.apple.com/in/app/loyaltyxpert/id1495613149) · [Play Store](https://play.google.com/store/apps/details?id=ecosmob.loyaltyxpert.com) |
-| [<img src="assets/icons/bonder.svg" width="40" />](https://apps.apple.com/in/app/bonder-community-builder/id1451478358) | **Bonder**<br/>`Swift · UIKit` | Meet people nearby through shared interests, then chat in the app | [App Store](https://apps.apple.com/in/app/bonder-community-builder/id1451478358) |
-| [<img src="assets/icons/chefbites.svg" width="40" />](https://apps.apple.com/in/app/chefbites/id6466628451) | **ChefBites**<br/>`Swift · MapKit` | Food delivery with live order status and courier tracking on a map | [App Store](https://apps.apple.com/in/app/chefbites/id6466628451) |
+| [<img src="assets/icons/limodad.svg" width="40" />](https://apps.apple.com/in/app/limodad-request-a-limo/id1522294727) | **LimoDad: Request a Limo**<br/>`iOS · US` | Book a chauffeured limo, SUV or sedan: pick-up, time and vehicle class | <a href="https://apps.apple.com/in/app/limodad-request-a-limo/id1522294727"><img src="https://img.shields.io/badge/App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" height="28" alt="App Store" /></a> |
+| [<img src="assets/icons/limodad-drivers.svg" width="40" />](https://apps.apple.com/in/app/limodad-drivers/id1506570135) | **LimoDad: Drivers**<br/>`iOS · US` | Chauffeurs and limo companies take rides and manage branches, vehicles and drivers | <a href="https://apps.apple.com/in/app/limodad-drivers/id1506570135"><img src="https://img.shields.io/badge/App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" height="28" alt="App Store" /></a> |
+| [<img src="assets/icons/smartfm.svg" width="40" />](https://apps.apple.com/in/app/smart-fm/id6745015712) | **SmartFM**<br/>`Flutter · HDFC Life` | Geo-fenced attendance, QR task checks and staff tracking across branches | <a href="https://apps.apple.com/in/app/smart-fm/id6745015712"><img src="https://img.shields.io/badge/App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" height="28" alt="App Store" /></a> <a href="https://play.google.com/store/apps/details?id=com.hdfclife.smartfm"><img src="https://img.shields.io/badge/Google_Play-000000?style=for-the-badge&logo=googleplay&logoColor=white" height="28" alt="Google Play" /></a> |
+| [<img src="assets/icons/mconnect.svg" width="40" />](https://play.google.com/store/apps/details?id=com.hdfclife.geofencing) | **HDFC Life MConnect**<br/>`SwiftUI · Kotlin · Java` | Native iOS and Android app for HDFC Life staff: geo-fenced check-in, attendance and leave tracking, SSO | <a href="https://store.apps-hdfclife.com/"><img src="https://img.shields.io/badge/iOS_Enterprise-000000?style=for-the-badge&logo=apple&logoColor=white" height="28" alt="iOS enterprise" /></a> <a href="https://play.google.com/store/apps/details?id=com.hdfclife.geofencing"><img src="https://img.shields.io/badge/Google_Play-000000?style=for-the-badge&logo=googleplay&logoColor=white" height="28" alt="Google Play" /></a> |
+| [<img src="assets/icons/dolphin-care.svg" width="40" />](https://apps.apple.com/in/app/dolphin-care/id6757064115) | **Dolphin Care**<br/>`Flutter` | Find nearby helpers for medical and daily care, then rate the visit | <a href="https://apps.apple.com/in/app/dolphin-care/id6757064115"><img src="https://img.shields.io/badge/App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" height="28" alt="App Store" /></a> <a href="https://play.google.com/store/apps/details?id=com.dolphin_healthcare_customer.join"><img src="https://img.shields.io/badge/Google_Play-000000?style=for-the-badge&logo=googleplay&logoColor=white" height="28" alt="Google Play" /></a> |
+| [<img src="assets/icons/dolphin-partner.svg" width="40" />](https://apps.apple.com/in/app/dolphin-care-partner/id6757067748) | **Dolphin Care Partner**<br/>`Flutter` | Helpers browse, accept and complete care requests | <a href="https://apps.apple.com/in/app/dolphin-care-partner/id6757067748"><img src="https://img.shields.io/badge/App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" height="28" alt="App Store" /></a> <a href="https://play.google.com/store/apps/details?id=com.join.dolphin_healthcare_helper"><img src="https://img.shields.io/badge/Google_Play-000000?style=for-the-badge&logo=googleplay&logoColor=white" height="28" alt="Google Play" /></a> |
+| [<img src="assets/icons/loyaltyxpert.svg" width="40" />](https://apps.apple.com/in/app/loyaltyxpert/id1495613149) | **LoyaltyXpert**<br/>`Flutter · Firebase` | Loyalty points, referrals and redemption for small businesses, synced with their CRM | <a href="https://apps.apple.com/in/app/loyaltyxpert/id1495613149"><img src="https://img.shields.io/badge/App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" height="28" alt="App Store" /></a> <a href="https://play.google.com/store/apps/details?id=ecosmob.loyaltyxpert.com"><img src="https://img.shields.io/badge/Google_Play-000000?style=for-the-badge&logo=googleplay&logoColor=white" height="28" alt="Google Play" /></a> |
+| [<img src="assets/icons/bonder.svg" width="40" />](https://apps.apple.com/in/app/bonder-community-builder/id1451478358) | **Bonder**<br/>`Swift · UIKit` | Meet people nearby through shared interests, then chat in the app | <a href="https://apps.apple.com/in/app/bonder-community-builder/id1451478358"><img src="https://img.shields.io/badge/App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" height="28" alt="App Store" /></a> |
+| [<img src="assets/icons/chefbites.svg" width="40" />](https://apps.apple.com/in/app/chefbites/id6466628451) | **ChefBites**<br/>`Swift · MapKit` | Food delivery with live order status and courier tracking on a map | <a href="https://apps.apple.com/in/app/chefbites/id6466628451"><img src="https://img.shields.io/badge/App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" height="28" alt="App Store" /></a> |
 
 ## Packages
 
@@ -119,6 +119,20 @@ Loading, empty and error states, pull-to-refresh and an API client with token re
 | Release | TestFlight, App Store Connect, Play Console, CocoaPods, Swift Package Manager |
 | Tools | Xcode, Android Studio, VS Code, Git, Sourcetree, SVN, Postman, Claude, Cursor, Codex |
 | Exploring | Kotlin Multiplatform, React Native, GenUI |
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=rutvikpipariya&hide_border=true&border_radius=12&background=0D1117&ring=54C5F8&fire=54C5F8&currStreakNum=EEF0F5&sideNums=EEF0F5&currStreakLabel=EEF0F5&sideLabels=A3A9B8&dates=7A8296&stroke=FFFFFF1A" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=rutvikpipariya&hide_border=true&border_radius=12&background=FFFFFF&ring=02569B&fire=02569B&currStreakNum=111827&sideNums=111827&currStreakLabel=111827&sideLabels=4B5565&dates=6B7487&stroke=1118271A" />
+  <img width="100%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=rutvikpipariya&hide_border=true&border_radius=12&background=0D1117&ring=54C5F8&fire=54C5F8&currStreakNum=EEF0F5&sideNums=EEF0F5&currStreakLabel=EEF0F5&sideLabels=A3A9B8&dates=7A8296&stroke=FFFFFF1A" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rutvikpipariya/rutvikpipariya/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rutvikpipariya/rutvikpipariya/output/github-contribution-grid-snake.svg" />
+  <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/rutvikpipariya/rutvikpipariya/output/github-contribution-grid-snake.svg" />
+</picture>
 
 ## Recent activity
 
