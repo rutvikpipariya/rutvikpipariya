@@ -20,29 +20,49 @@
 
 ## 👨‍💻 About Me
 
-```swift
-struct RutvikPipaliya {
-    let role       = "Mobile App Developer"
-    let company    = "Groot Technologies Pvt. Ltd."
-    let location   = "Ahmedabad, Gujarat 🇮🇳"
-    let experience = "2.5+ years · iOS Native & Flutter"
+<div align="center">
 
-    let stack = [
-        "iOS":     ["Swift", "SwiftUI", "UIKit", "Combine", "CoreLocation", "MapKit"],
-        "Flutter": ["Dart", "GetX", "Provider", "Material Design"],
-        "Backend": ["Firebase", "REST APIs", "SSO", "Push Notifications"]
-    ]
+<img src="https://img.shields.io/badge/📱_Apps_Shipped-7%2B-02569B?style=for-the-badge&labelColor=0D1B2A" />
+<img src="https://img.shields.io/badge/📦_pub.dev_Packages-2-0175C2?style=for-the-badge&labelColor=0D1B2A" />
+<img src="https://img.shields.io/badge/⏳_Experience-2.5%2B_Years-FA7343?style=for-the-badge&labelColor=0D1B2A" />
+<img src="https://img.shields.io/badge/🏢_Enterprise_Client-HDFC_Life-34A853?style=for-the-badge&labelColor=0D1B2A" />
 
-    let architecture = ["MVVM", "MVC", "Clean Architecture"]
-    let currentlyExploring = ["Kotlin Multiplatform", "React Native", "GenUI / AI-driven UI"]
-    let motto = "Code is not just syntax, it's about crafting experiences."
-}
-```
+</div>
 
-- 🏢 Building **enterprise & consumer apps** used by **HDFC Life** branches and small businesses across India
-- 📦 Author of **2 open-source Flutter packages** published on [pub.dev](https://pub.dev)
-- 📍 Specialised in **geo-fencing, real-time data, location services** and **App Store / Play Store releases**
-- 🤖 Daily driver of AI dev tools: **Claude · Cursor · Codex · ChatGPT · Antigravity**
+<br/>
+
+<table>
+<tr>
+<td width="58%" valign="top">
+
+### Hey there 👋
+
+I'm **Rutvik**, a **Mobile App Developer** at **Groot Technologies** who turns ideas into fast, polished apps for **iOS** and **Android**.
+
+I work across **Swift (SwiftUI / UIKit)** and **Flutter**, and I enjoy the hard parts: **geo-fencing, real-time data, location services** and getting apps through **App Store & Play Store** review.
+
+My apps are used every day by **HDFC Life** branch staff, care seekers on **Dolphin Care**, and small businesses running loyalty programmes on **LoyaltyXpert**.
+
+When I'm not shipping client work, I build **open-source Flutter packages** that bring native iOS feel to Flutter.
+
+</td>
+<td width="42%" valign="top">
+
+### ⚡ Quick Facts
+
+🏢 **Now:** Groot Technologies<br/>
+📍 **Based in:** Ahmedabad, India 🇮🇳<br/>
+📱 **Focus:** iOS Native · Flutter<br/>
+🏗️ **Architecture:** MVVM · Clean · MVC<br/>
+🔥 **Backend:** Firebase · REST · SSO<br/>
+🧪 **Exploring:** KMP · React Native · GenUI<br/>
+🤖 **AI Toolkit:** Claude · Cursor · Codex<br/>
+💬 **Ask me about:** Swift, Flutter, Liquid Glass<br/>
+⚡ **Fun fact:** I bring iOS 26 Liquid Glass to Flutter
+
+</td>
+</tr>
+</table>
 
 ---
 
