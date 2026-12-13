@@ -4,7 +4,54 @@
   <img alt="Rutvik Pipaliya. iOS and Flutter developer with nine shipped apps. Now at Growideas Innovations" src="https://raw.githubusercontent.com/rutvikpipariya/rutvikpipariya/main/assets/header-dark.svg?v=4" width="100%" />
 </picture>
 
-[LinkedIn](https://www.linkedin.com/in/rutvikpipaliya) · [Email](mailto:rutvikpipariya2@gmail.com) · [pub.dev](https://pub.dev/packages/glassy_ui_ios)
+<a href="https://github.com/rutvikpipariya">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=54C5F8&vCenter=true&width=600&lines=3%2B+years+%C2%B7+SwiftUI+%C2%B7+UIKit+%C2%B7+Flutter;9+apps+shipped+in+the+US+%26+India;Author+of+2+open-source+Flutter+packages" alt="Typing SVG" />
+</a>
+
+<a href="https://www.linkedin.com/in/rutvikpipaliya"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:rutvikpipariya2@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://pub.dev/packages?q=glassy_ui_ios+OR+base_widget_flutter"><img src="https://img.shields.io/badge/pub.dev-0175C2?style=for-the-badge&logo=dart&logoColor=white" /></a>
+<a href="https://www.google.com/search?q=Rutvik+Pipaliya"><img src="https://img.shields.io/badge/Google%20Me-4285F4?style=for-the-badge&logo=google&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=rutvikpipariya&style=for-the-badge&color=02569B&label=PROFILE+VIEWS" />
+
+## About Me
+
+<img src="https://img.shields.io/badge/Apps_Shipped-9-02569B?style=for-the-badge&labelColor=0D1B2A" />
+<img src="https://img.shields.io/badge/pub.dev_Packages-2-0175C2?style=for-the-badge&labelColor=0D1B2A" />
+<img src="https://img.shields.io/badge/Experience-3%2B_Years-FA7343?style=for-the-badge&labelColor=0D1B2A" />
+<img src="https://img.shields.io/badge/Enterprise_Client-HDFC_Life-34A853?style=for-the-badge&labelColor=0D1B2A" />
+<img src="https://img.shields.io/badge/Shipped_to-USA_%26_India-8A2BE2?style=for-the-badge&labelColor=0D1B2A" />
+
+<table>
+<tr>
+<td width="58%" valign="top">
+
+I'm **Rutvik**, a **Mobile App Developer** at **Growideas Innovations** with **3+ years** of turning ideas into fast, polished apps for **iOS** and **Android**.
+
+I've built deep, production-level expertise in **SwiftUI**, **UIKit** and **Flutter**. Today I work mainly in **Flutter**, alongside **native SwiftUI iOS** projects part-time. I enjoy the hard parts: **geo-fencing, real-time data, location services** and getting apps through **App Store & Play Store** review.
+
+My apps are used every day by **HDFC Life** branch staff, limo riders and chauffeurs across the **US** on **LimoDad**, care seekers on **Dolphin Care**, and small businesses running loyalty programmes on **LoyaltyXpert**.
+
+When I'm not shipping client work, I build **open-source Flutter packages** that bring native iOS feel to Flutter.
+
+</td>
+<td width="42%" valign="top">
+
+**Quick facts**
+
+**Now:** Growideas Innovations<br/>
+**Based in:** Ahmedabad, India<br/>
+**Mastered:** SwiftUI · UIKit · Flutter<br/>
+**Now building:** Flutter + native SwiftUI<br/>
+**Architecture:** MVVM · Clean · MVC<br/>
+**Backend:** Firebase · REST · SSO<br/>
+**Exploring:** KMP · React Native · GenUI<br/>
+**AI toolkit:** Claude · Cursor · Codex<br/>
+**Ask me about:** Swift, Flutter, Liquid Glass
+
+</td>
+</tr>
+</table>
 
 <br/>
 
@@ -110,6 +157,38 @@ Loading, empty and error states, pull-to-refresh and an API client with token re
 
 ## Stack
 
+<img src="https://skillicons.dev/icons?i=swift,flutter,dart,kotlin,ts,react,firebase&perline=7" />
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=apple,androidstudio,vscode,git,github,bitbucket,postman&perline=7" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white" />
+<img src="https://img.shields.io/badge/UIKit-2396F3?style=for-the-badge&logo=apple&logoColor=white" />
+<img src="https://img.shields.io/badge/Combine-FA7343?style=for-the-badge&logo=swift&logoColor=white" />
+<img src="https://img.shields.io/badge/CoreLocation-555555?style=for-the-badge&logo=apple&logoColor=white" />
+<img src="https://img.shields.io/badge/MapKit-34A853?style=for-the-badge&logo=googlemaps&logoColor=white" />
+<img src="https://img.shields.io/badge/Alamofire-E34F26?style=for-the-badge&logo=swift&logoColor=white" />
+<img src="https://img.shields.io/badge/Kingfisher-1E90FF?style=for-the-badge&logo=swift&logoColor=white" />
+<img src="https://img.shields.io/badge/Realm-39477F?style=for-the-badge&logo=realm&logoColor=white" />
+<img src="https://img.shields.io/badge/GetX-8A2BE2?style=for-the-badge&logo=flutter&logoColor=white" />
+<img src="https://img.shields.io/badge/Provider-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+<img src="https://img.shields.io/badge/CocoaPods-EE3322?style=for-the-badge&logo=cocoapods&logoColor=white" />
+<img src="https://img.shields.io/badge/Swift_PM-F05138?style=for-the-badge&logo=swift&logoColor=white" />
+<img src="https://img.shields.io/badge/TestFlight-0D96F6?style=for-the-badge&logo=apple&logoColor=white" />
+<img src="https://img.shields.io/badge/App_Store_Connect-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" />
+<img src="https://img.shields.io/badge/Play_Console-414141?style=for-the-badge&logo=googleplay&logoColor=white" />
+<img src="https://img.shields.io/badge/Sourcetree-0052CC?style=for-the-badge&logo=sourcetree&logoColor=white" />
+<img src="https://img.shields.io/badge/SVN-809CC9?style=for-the-badge&logo=subversion&logoColor=white" />
+
+**AI-powered workflow**
+
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
+<img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+
 | | |
 |---|---|
 | iOS | Swift, SwiftUI, UIKit, Combine, CoreLocation, MapKit, Alamofire, Kingfisher, Realm |
@@ -120,7 +199,26 @@ Loading, empty and error states, pull-to-refresh and an API client with token re
 | Tools | Xcode, Android Studio, VS Code, Git, Sourcetree, SVN, Postman, Claude, Cursor, Codex |
 | Exploring | Kotlin Multiplatform, React Native, GenUI |
 
-## Contributions
+## GitHub Analytics
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-trophies.vercel.app/?username=rutvikpipariya&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-trophies.vercel.app/?username=rutvikpipariya&theme=flat&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" />
+  <img alt="GitHub trophies" src="https://github-trophies.vercel.app/?username=rutvikpipariya&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=rutvikpipariya&show_icons=true&count_private=true&hide_border=true&border_radius=12&bg_color=0D1117&title_color=54C5F8&icon_color=54C5F8&text_color=EEF0F5" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=rutvikpipariya&show_icons=true&count_private=true&hide_border=true&border_radius=12&bg_color=FFFFFF&title_color=02569B&icon_color=02569B&text_color=111827" />
+  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=rutvikpipariya&show_icons=true&count_private=true&hide_border=true&border_radius=12&bg_color=0D1117&title_color=54C5F8&icon_color=54C5F8&text_color=EEF0F5" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=rutvikpipariya&layout=compact&hide_border=true&border_radius=12&bg_color=0D1117&title_color=54C5F8&text_color=EEF0F5" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=rutvikpipariya&layout=compact&hide_border=true&border_radius=12&bg_color=FFFFFF&title_color=02569B&text_color=111827" />
+  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rutvikpipariya&layout=compact&hide_border=true&border_radius=12&bg_color=0D1117&title_color=54C5F8&text_color=EEF0F5" />
+</picture>
+
+### Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=rutvikpipariya&hide_border=true&border_radius=12&background=0D1117&ring=54C5F8&fire=54C5F8&currStreakNum=EEF0F5&sideNums=EEF0F5&currStreakLabel=EEF0F5&sideLabels=A3A9B8&dates=7A8296&stroke=FFFFFF1A" />
@@ -141,4 +239,20 @@ Loading, empty and error states, pull-to-refresh and an API client with token re
 
 <br/>
 
-Open to work on mobile products, Flutter packages and native iOS. [LinkedIn](https://www.linkedin.com/in/rutvikpipaliya) · [Email](mailto:rutvikpipariya2@gmail.com)
+## Currently Focusing On
+
+- Building production apps in **Flutter**, with part-time **native SwiftUI** iOS work
+- Advanced iOS architecture: **MVVM, Clean Architecture, modularisation**
+- Flutter **performance optimisation** & native platform views
+- **In-App Purchases & Subscriptions**
+- Exploring **Kotlin Multiplatform**, **React Native** and **GenUI**
+
+## Let's Connect
+
+Open to collaborations on mobile products, Flutter packages and iOS projects.
+
+<a href="https://www.linkedin.com/in/rutvikpipaliya"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:rutvikpipariya2@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/rutvikpipariya?tab=repositories"><img src="https://img.shields.io/badge/Explore_Repos-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+"Code is not just syntax, it's about crafting experiences."
