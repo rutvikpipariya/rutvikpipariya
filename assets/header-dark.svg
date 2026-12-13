@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="188" viewBox="0 0 880 188">
+<style>
+  .r{opacity:0;animation:r .45s cubic-bezier(0.22,1,0.36,1) forwards}
+  .r1{animation-delay:.05s} .r2{animation-delay:.1s} .r3{animation-delay:.15s} .r4{animation-delay:.2s}
+  @keyframes r{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .live{animation:live 2.4s ease-in-out infinite}
+  @keyframes live{0%,100%{opacity:1}50%{opacity:.35}}
+  @media (prefers-reduced-motion: reduce){.r,.live{animation:none;opacity:1}}
+</style>
+<text class="r r1" x="0" y="20" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#7a8296">rutvikpipariya · Ahmedabad, India</text>
+<text class="r r2" x="0" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="48" font-weight="500" letter-spacing="-1.2" fill="#eef0f5">Rutvik Pipaliya</text>
+<text class="r r3" x="0" y="116" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#a3a9b8">iOS and Flutter developer with nine shipped apps, used every day by</text>
+<text class="r r3" x="0" y="144" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#a3a9b8">HDFC Life staff in India and limo riders in the US</text>
+<g class="r r4" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="13">
+  <circle class="live" cx="5" cy="175" r="4" fill="#4cc38a"/>
+  <text x="18" y="179" fill="#7a8296">Now at <tspan fill="#eef0f5">Growideas Innovations</tspan> · Flutter, with native SwiftUI part-time</text>
+</g>
+</svg>
